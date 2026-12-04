@@ -21921,6 +21921,7 @@
         "comp.hlsl": "shader",
         "tess.hlsl": "shader",
         "wgsl": "shader",
+        "wesl": "shader",
         "spv": "shader",
         "slang": "shader",
         "cginc": "shader",
